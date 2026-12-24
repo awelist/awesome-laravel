@@ -107,6 +107,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Laravel Vapor](https://vapor.laravel.com/) – Serverless Laravel on AWS.
 - [Deployer](https://deployer.org/) – PHP deployment automation.
 - [Docker Laravel Sail](https://laravel.com/docs/sail) – Docker-based local environment.
+- [Laravel hosting and deployment guide](https://html5advent.com/guides/best-hosting-for-laravel) – Server requirements, Nginx, queue worker and scheduler setup, with real prices for shared hosting, Laravel Cloud, Forge on a VPS and a plain VPS.
 
 ## UI, Components & Frontend
 
